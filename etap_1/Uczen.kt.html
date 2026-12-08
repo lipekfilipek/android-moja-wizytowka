@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>Uczen.kt</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #cf8e6d;}
+.s1 { color: #bcbec4;}
+.s2 { color: #bcbec4;}
+.s3 { color: #6aab73;}
+.s4 { color: #2aacb8;}
+</style>
+</head>
+<body bgcolor="#191a1c">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+Uczen.kt</font>
+</center></td></tr></table>
+<pre><span class="s0">package </span><span class="s1">com</span><span class="s2">.</span><span class="s1">example</span><span class="s2">.</span><span class="s1">mojaklasa</span>
+
+<span class="s0">class </span><span class="s1">Uczen </span><span class="s2">{</span>
+    <span class="s0">fun </span><span class="s1">policzGodziny</span><span class="s2">(</span><span class="s1">godzinTygodniowo: Int</span><span class="s2">, </span><span class="s1">liczbaTygodni: Int</span><span class="s2">)</span><span class="s1">: Int </span><span class="s2">{</span>
+        <span class="s0">return </span><span class="s1">godzinTygodniowo </span><span class="s2">* </span><span class="s1">liczbaTygodni</span>
+    <span class="s2">}</span>
+    <span class="s0">fun </span><span class="s1">main</span><span class="s2">() {</span>
+        <span class="s0">val </span><span class="s1">imie </span><span class="s2">= </span><span class="s3">&quot;Filip&quot;</span>
+        <span class="s0">var </span><span class="s1">klasa </span><span class="s2">= </span><span class="s3">&quot;5TA&quot;</span>
+        <span class="s0">val </span><span class="s1">kierunek </span><span class="s2">= </span><span class="s3">&quot;Technik Programista&quot;</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;=== DANE UCZNIA ===&quot;</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Imię/Pseudonim: </span><span class="s0">$</span><span class="s1">imie</span><span class="s3">&quot;</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Klasa: </span><span class="s0">$</span><span class="s1">klasa</span><span class="s3">&quot;</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;Kierunek kształcenia: </span><span class="s0">$</span><span class="s1">kierunek</span><span class="s3">&quot;</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;</span><span class="s0">\n</span><span class="s3">=== LICZBA GODZIN ZAJĘĆ ===&quot;</span><span class="s2">)</span>
+        <span class="s0">val </span><span class="s1">wynik1 </span><span class="s2">= </span><span class="s1">policzGodziny</span><span class="s2">(</span><span class="s4">30</span><span class="s2">, </span><span class="s4">4</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;30 godzin tygodniowo przez 4 tygodnie = </span><span class="s0">$</span><span class="s1">wynik1 </span><span class="s3">godzin&quot;</span><span class="s2">)</span>
+        <span class="s0">val </span><span class="s1">wynik2 </span><span class="s2">= </span><span class="s1">policzGodziny</span><span class="s2">(</span><span class="s4">35</span><span class="s2">, </span><span class="s4">5</span><span class="s2">)</span>
+        <span class="s1">println</span><span class="s2">(</span><span class="s3">&quot;35 godzin tygodniowo przez 5 tygodni = </span><span class="s0">$</span><span class="s1">wynik2 </span><span class="s3">godzin&quot;</span><span class="s2">)</span>
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
